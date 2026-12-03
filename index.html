@@ -578,6 +578,20 @@
       font-size: 16px;
       font-weight: 700;
       letter-spacing: -0.3px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .project-logo {
+      width: 36px;
+      height: 36px;
+      flex: none;
+      border-radius: 9px;
+      background: #fff;
+      object-fit: cover;
+      box-shadow: 0 0 0 1px rgba(128, 128, 128, 0.22);
     }
 
     .project-tag {
@@ -1464,7 +1478,7 @@
         <div class="projects-grid">
           <div class="project-card animate-in d3">
             <div class="project-header">
-              <div class="project-name">Aminly</div>
+              <div class="project-name"><img class="project-logo" src="assets/logos/aminly.webp" width="36" height="36" alt="" loading="lazy" decoding="async"><span>Aminly</span></div>
               <div class="project-tag">Islamic · App</div>
             </div>
             <div class="project-desc">Free Muslim app — Madani muṣḥaf, accurate prayer times and adhan, qibla, hadith and du'ā. No ads, no account.</div>
@@ -1475,7 +1489,7 @@
           </div>
           <div class="project-card animate-in d3">
             <div class="project-header">
-              <div class="project-name">Quay</div>
+              <div class="project-name"><img class="project-logo" src="assets/logos/quay.webp" width="36" height="36" alt="" loading="lazy" decoding="async"><span>Quay</span></div>
               <div class="project-tag">Dev Tools</div>
             </div>
             <div class="project-desc">Native cross-platform database client for 20+ engines — SQL, MongoDB, Redis and more, with SSH tunneling and prod-tag confirmations.</div>
@@ -1486,18 +1500,18 @@
           </div>
           <div class="project-card animate-in d4">
             <div class="project-header">
-              <div class="project-name">Posz</div>
+              <div class="project-name"><img class="project-logo" src="assets/logos/zaditos.webp" width="36" height="36" alt="" loading="lazy" decoding="async"><span>ZaditOS</span></div>
               <div class="project-tag coral">F&amp;B · POS</div>
             </div>
-            <div class="project-desc">Cashier, table ordering, kitchen, stock and reports in one system built for Indonesian F&amp;B operators.</div>
+            <div class="project-desc">Sell, track stock, buy from suppliers and keep the books for your business, in one workspace.</div>
             <div class="project-actions">
               
-              <a href="https://posz.uncle-z.com/" target="_blank" rel="noopener" class="visit-btn" data-hover>Visit site <span aria-hidden="true">→</span></a>
+              <a href="https://zadit.cloud/" target="_blank" rel="noopener" class="visit-btn" data-hover>Visit site <span aria-hidden="true">→</span></a>
             </div>
           </div>
           <div class="project-card animate-in d4">
             <div class="project-header">
-              <div class="project-name">Knurl</div>
+              <div class="project-name"><img class="project-logo" src="assets/logos/knurl.webp" width="36" height="36" alt="" loading="lazy" decoding="async"><span>Knurl</span></div>
               <div class="project-tag coral">CMMS · SaaS</div>
             </div>
             <div class="project-desc">Simple, mobile-first work-order app for the team that keeps your building running. Photo proof on every fix. Works offline. No per-user pricing.</div>
@@ -1508,7 +1522,7 @@
           </div>
           <div class="project-card animate-in d5">
             <div class="project-header">
-              <div class="project-name">HRDex</div>
+              <div class="project-name"><img class="project-logo" src="assets/logos/hrdex.webp" width="36" height="36" alt="" loading="lazy" decoding="async"><span>HRDex</span></div>
               <div class="project-tag coral">Productivity</div>
             </div>
             <div class="project-desc">Leave approvals, attendance tracking and payslips, managed through chat apps like Telegram, Slack and WhatsApp. No app downloads.</div>
@@ -1519,7 +1533,7 @@
           </div>
           <div class="project-card animate-in d5">
             <div class="project-header">
-              <div class="project-name">Pakem</div>
+              <div class="project-name"><img class="project-logo" src="assets/logos/pakem.webp" width="36" height="36" alt="" loading="lazy" decoding="async"><span>Pakem</span></div>
               <div class="project-tag coral">Restaurants · SaaS</div>
             </div>
             <div class="project-desc">Admin panel for cafés, restaurants and chains: SOP workflows, users and roles, and every store in one place.</div>
@@ -1530,7 +1544,7 @@
           </div>
           <div class="project-card animate-in d6">
             <div class="project-header">
-              <div class="project-name">SplitEasy</div>
+              <div class="project-name"><img class="project-logo" src="assets/logos/spliteasy.webp" width="36" height="36" alt="" loading="lazy" decoding="async"><span>SplitEasy</span></div>
               <div class="project-tag">Utilities</div>
             </div>
             <div class="project-desc">Snap the receipt, mark who had what, and every friend gets their own link with their share. Free for any number of people.</div>
@@ -1542,7 +1556,7 @@
           </div>
           <div class="project-card animate-in d6">
             <div class="project-header">
-              <div class="project-name">ToolzPad</div>
+              <div class="project-name"><img class="project-logo" src="assets/logos/toolzpad.webp" width="36" height="36" alt="" loading="lazy" decoding="async"><span>ToolzPad</span></div>
               <div class="project-tag">Utilities</div>
             </div>
             <div class="project-desc">OCR, QR codes, file converter, passwords, invoices, JSON and more in one private app. No ads, no subscription.</div>
@@ -1553,7 +1567,7 @@
           </div>
           <div class="project-card animate-in d7">
             <div class="project-header">
-              <div class="project-name">Skoru</div>
+              <div class="project-name"><img class="project-logo" src="assets/logos/skoru.webp" width="36" height="36" alt="" loading="lazy" decoding="async"><span>Skoru</span></div>
               <div class="project-tag coral">Sports · SaaS</div>
             </div>
             <div class="project-desc">Real-time live scoreboard for amateur and recreational sports. Track scores and share live games.</div>
@@ -1564,7 +1578,7 @@
           </div>
           <div class="project-card animate-in d7">
             <div class="project-header">
-              <div class="project-name"><img src="assets/kota-wordmark.webp" width="108" height="36" alt="Kota" style="display:block"></div>
+              <div class="project-name"><img class="project-logo" src="assets/logos/kota.webp" width="36" height="36" alt="" loading="lazy" decoding="async"><span>Kota</span></div>
               <div class="project-tag coral">Games · Closed testing</div>
             </div>
             <div class="project-desc">Play a board game across 24 Indonesian cities, or play Ludo. Take turns on one device or join friends online. In closed testing on Android, iPhone and iPad.</div>
@@ -1574,7 +1588,7 @@
           </div>
           <div class="project-card animate-in d7">
             <div class="project-header">
-              <div class="project-name">ZClawd</div>
+              <div class="project-name"><img class="project-logo" src="assets/logos/zclawd.webp" width="36" height="36" alt="" loading="lazy" decoding="async"><span>ZClawd</span></div>
               <div class="project-tag coral">AI · Open Source</div>
             </div>
             <div class="project-desc">Always-on AI assistant powered by Claude Code — open-source OpenClaw alternative with Telegram and long-term memory.</div>
