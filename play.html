@@ -944,6 +944,16 @@
     text-shadow: 0 4px 16px rgba(0,0,0,0.4);
   }
 
+  .menu-logo {
+    width: 1.1em; height: 1.1em; min-width: 22px; min-height: 22px;
+    border-radius: 22%;
+    vertical-align: -0.2em;
+    margin-right: 0.45em;
+    object-fit: cover;
+    background: #fff;
+    box-shadow: 0 0 0 1px rgba(255,255,255,0.18);
+  }
+
   .menu-item:hover { color: var(--white); }
 
   .menu-item.active {
@@ -1895,16 +1905,17 @@
     // SCENE DATA
     // ============================================
     const PRODUCTS = [
-      { name: 'Aminly',      tag: 'Islamic · App',      url: 'https://aminly.app/',                       desc: 'Free Muslim app — Madani muṣḥaf, accurate prayer times and adhan, qibla, hadith and du\'ā. iPhone, Android, Huawei. No ads, no account.' },
-      { name: 'Quay',        tag: 'Dev Tools',          url: 'https://quay.uncle-z.com/',                 desc: 'Native cross-platform database client for 20+ engines — SQL, MongoDB, Redis and more, with SSH tunneling and prod-tag confirmations.' },
-      { name: 'Posz',        tag: 'F&B · POS',          url: 'https://posz.uncle-z.com/',                 desc: 'Cashier, table ordering, kitchen, stock and reports in one system built for Indonesian F&B operators.' },
-      { name: 'Knurl',       tag: 'CMMS · SaaS',        url: 'https://knurl.work/',                       desc: 'Simple, mobile-first work-order app for the team that keeps your building running. Works offline. No per-user pricing.' },
-      { name: 'HRDex',       tag: 'Productivity',       url: 'https://hrdex.co/',                         desc: 'Leave approvals, attendance tracking and payslips, managed through chat apps like Telegram, Slack and WhatsApp.' },
-      { name: 'Pakem',       tag: 'Restaurants · SaaS', url: 'https://pakem.uncle-z.com/',                desc: 'Admin panel for cafés, restaurants and chains: SOP workflows, users and roles, and every store in one place.' },
-      { name: 'SplitEasy',   tag: 'Utilities',          url: 'https://spliteasy.uncle-z.com/',            desc: 'Snap the receipt, mark who had what, and every friend gets their own link with their share. On the App Store and Google Play.' },
-      { name: 'ToolzPad',    tag: 'Utilities',          url: 'https://toolzpad.uncle-z.com/',             desc: 'OCR, QR codes, file converter, passwords, invoices, JSON and more in one private app. iPhone and Mac.' },
-      { name: 'Skoru',       tag: 'Sports · SaaS',      url: 'https://skoru.club/',                       desc: 'Real-time live scoreboard for amateur and recreational sports. Track scores and share live games.' },
-      { name: 'ZClawd',      tag: 'AI · Open Source',   url: 'https://github.com/zaidysf/zclawd',         desc: 'Always-on AI assistant powered by Claude Code — open-source OpenClaw alternative with Telegram and long-term memory.' }
+      { logo: 'aminly', name: 'Aminly',      tag: 'Islamic · App',      url: 'https://aminly.app/',                       desc: 'Free Muslim app — Madani muṣḥaf, accurate prayer times and adhan, qibla, hadith and du\'ā. iPhone, Android, Huawei. No ads, no account.' },
+      { logo: 'quay', name: 'Quay',        tag: 'Dev Tools',          url: 'https://quay.uncle-z.com/',                 desc: 'Native cross-platform database client for 20+ engines — SQL, MongoDB, Redis and more, with SSH tunneling and prod-tag confirmations.' },
+      { logo: 'zaditos', name: 'ZaditOS',     tag: 'F&B · POS',          url: 'https://zadit.cloud/',                      desc: 'Sell, track stock, buy from suppliers and keep the books for your business, in one workspace.' },
+      { logo: 'knurl', name: 'Knurl',       tag: 'CMMS · SaaS',        url: 'https://knurl.work/',                       desc: 'Simple, mobile-first work-order app for the team that keeps your building running. Works offline. No per-user pricing.' },
+      { logo: 'hrdex', name: 'HRDex',       tag: 'Productivity',       url: 'https://hrdex.co/',                         desc: 'Leave approvals, attendance tracking and payslips, managed through chat apps like Telegram, Slack and WhatsApp.' },
+      { logo: 'pakem', name: 'Pakem',       tag: 'Restaurants · SaaS', url: 'https://pakem.uncle-z.com/',                desc: 'Admin panel for cafés, restaurants and chains: SOP workflows, users and roles, and every store in one place.' },
+      { logo: 'spliteasy', name: 'SplitEasy',   tag: 'Utilities',          url: 'https://spliteasy.uncle-z.com/',            desc: 'Snap the receipt, mark who had what, and every friend gets their own link with their share. On the App Store and Google Play.' },
+      { logo: 'toolzpad', name: 'ToolzPad',    tag: 'Utilities',          url: 'https://toolzpad.uncle-z.com/',             desc: 'OCR, QR codes, file converter, passwords, invoices, JSON and more in one private app. iPhone and Mac.' },
+      { logo: 'skoru', name: 'Skoru',       tag: 'Sports · SaaS',      url: 'https://skoru.club/',                       desc: 'Real-time live scoreboard for amateur and recreational sports. Track scores and share live games.' },
+      { logo: 'kota', name: 'Kota',        tag: 'Games · Testing',    url: 'https://kota.uncle-z.com/en',               desc: 'Play a board game across 24 Indonesian cities, or play Ludo. Take turns on one device or join friends online. In closed testing on Android, iPhone and iPad.' },
+      { logo: 'zclawd', name: 'ZClawd',      tag: 'AI · Open Source',   url: 'https://github.com/zaidysf/zclawd',         desc: 'Always-on AI assistant powered by Claude Code — open-source OpenClaw alternative with Telegram and long-term memory.' }
     ];
 
     const SKILLS = [
@@ -1992,7 +2003,7 @@
         'INITIALIZING SYSTEM',
         'LOADING STUDIO MODULE',
         'MOUNTING PRODUCT REGISTRY',
-        '10 PRODUCTS DETECTED',
+        '11 PRODUCTS DETECTED',
         'AUDIO SUBSYSTEM',
         'SHADER COMPILATION',
         'READY'
@@ -2076,7 +2087,7 @@
             </div>
           </div>
           <div class="menu" id="menuList">
-            <div class="menu-item" data-action="products">PRODUCTS <span class="tag">10 SHIPPED</span></div>
+            <div class="menu-item" data-action="products">PRODUCTS <span class="tag">11 SHIPPED</span></div>
             <div class="menu-item" data-action="story">STORY MODE</div>
             <div class="menu-item" data-action="capabilities">CAPABILITIES</div>
             <div class="menu-item" data-action="contact">WORK WITH US</div>
@@ -2097,7 +2108,7 @@
         () => { playBack(); setTimeout(() => window.location.href = '/', 400); }
       ], [
         { tag: 'GT* 5 · BETA', text: 'Launch Grand Theft Arcade — top-down city sandbox. Press Enter to play.' },
-        { tag: 'PRODUCTS', text: '10 live and in-development products across AI, SaaS, native apps, and developer tools.' },
+        { tag: 'PRODUCTS', text: '11 live and in-development products across AI, SaaS, native apps, and developer tools.' },
         { tag: 'STORY MODE', text: 'Meet Zaid Yasyaf — the founder behind uncle-z. Ex-Tokopedia, ex-Mekari, 10+ years building software.' },
         { tag: 'CAPABILITIES', text: 'The full studio stack: languages, databases, cloud, mobile, AI/ML. What we build with.' },
         { tag: 'WORK WITH US', text: 'Project inquiries, consulting, partnerships, or just say hi.' },
@@ -2153,12 +2164,12 @@
       mainEl.innerHTML = `
         <div class="title-block scene">
           <div class="scene-title"><span class="accent">PRODUCTS<span style="color:var(--coral)">.</span></span></div>
-          <div class="scene-subtitle">10 PROJECTS · LIVE &amp; IN DEV</div>
+          <div class="scene-subtitle">11 PROJECTS · LIVE &amp; IN DEV</div>
         </div>
         <div class="right-content scene">
           <div class="menu" id="menuList">
             ${PRODUCTS.map((p, i) => `
-              <div class="menu-item" data-index="${i}" data-action="product:${i}">${p.name.toUpperCase()} <span class="tag">${p.tag}</span><span class="ext-icon">↗</span></div>
+              <div class="menu-item" data-index="${i}" data-action="product:${i}"><img class="menu-logo" src="assets/logos/${p.logo}.webp" width="30" height="30" alt="">${p.name.toUpperCase()} <span class="tag">${p.tag}</span><span class="ext-icon">↗</span></div>
             `).join('')}
             <div class="menu-item" data-action="back" style="margin-top:12px;font-size:0.7em;color:var(--coral);">◀ BACK</div>
           </div>
@@ -2169,7 +2180,7 @@
         setTimeout(() => window.open(p.url, '_blank', 'noopener,noreferrer'), 250);
       });
       handlers.push(() => goBack());
-      const previews = PRODUCTS.map(p => ({ tag: `${p.name} · ${p.tag}`, text: `${p.desc}  →  ${p.url}` }));
+      const previews = PRODUCTS.map(p => ({ tag: `<img class="menu-logo" src="assets/logos/${p.logo}.webp" width="22" height="22" alt="" style="width:22px;height:22px;margin-right:8px">${p.name} · ${p.tag}`, text: `${p.desc}  →  ${p.url}` }));
       previews.push({ tag: 'BACK', text: 'Return to main menu.' });
       hookMenu(handlers, previews);
     }

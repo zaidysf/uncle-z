@@ -16,7 +16,7 @@ The marketing site for **uncle-z** — an independent product studio shipping AI
 
 1. **Hero** — wordmark, one-line studio pitch, contact links, "Explore →"
 2. **What we build** — `Products that solve real problems.` Studio one-liner + 4 stat cards (9+ Products, 30+ Projects, 10+ Years, ∞ Team) + tag row (`AI · SaaS · Native apps · E-commerce · Dev tools`)
-3. **What we ship** — product grid (Aminly, Quay, Posz, Knurl, HRDex, Pakem, SplitEasy, ToolzPad, Skoru, ZClawd) — each card has name, category tag, blurb, a "Visit site" button and the official store badges for the stores where the product is live (`assets/badges/`)
+3. **What we ship** — product grid (Aminly, Quay, ZaditOS, Knurl, HRDex, Pakem, SplitEasy, ToolzPad, Skoru, ZClawd) — each card has name, category tag, blurb, a "Visit site" button and the official store badges for the stores where the product is live (`assets/badges/`)
 4. **Led by Zaid. Built by the team.** — founder bio + "previously at" tags (Tokopedia, Mekari, Perqara, Denning IT, UangTeman) + Connect links
 5. **The studio stack.** — capabilities grouped by Languages / Databases / Cloud & DevOps / Frontend / Mobile / AI & ML / Domain Expertise
 6. **Let's build something great.** — contact form (name, email, topic dropdown, message) + GitHub / LinkedIn / `hello@uncle-z.com`
