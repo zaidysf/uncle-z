@@ -54,6 +54,15 @@
     .footer-legal { margin-top: 96px; padding-top: 32px; border-top: 1px solid var(--border); font-family: var(--font-mono); font-size: 12px; color: var(--text-muted); }
     .footer-legal a { color: var(--text-muted); border-bottom: none; margin-right: 16px; }
     .footer-legal a:hover { color: var(--text); }
+    .wrap { overflow-wrap: anywhere; }
+    .footer-legal { display: flex; flex-wrap: wrap; gap: 2px 18px; }
+    .nav a, .footer-legal a { display: inline-flex; align-items: center; min-height: 44px; margin: 0; }
+    @media (max-width: 600px), (max-height: 480px) {
+      .wrap { padding: 20px clamp(16px, 5vw, 32px) 48px; }
+      .nav, .meta { margin-bottom: 28px; }
+      h2 { margin-top: 32px; }
+      .footer-legal { margin-top: 48px; padding-top: 16px; }
+    }
   </style>
 </head>
 <body>

@@ -679,14 +679,11 @@
       color: #fff;
     }
 
-    /* Products slide holds ten cards with store badges: let it scroll when the window is short */
-    .slide[data-slide="2"] {
-      overflow-y: auto;
-      align-items: flex-start;
-    }
-
-    .slide[data-slide="2"] > .slide-content {
+    /* Fixed controls stay outside each slide's scrolling area. */
+    .slide > .slide-content {
       margin-block: auto;
+      min-width: 0;
+      overflow-wrap: anywhere;
     }
 
     /* ===================== */
@@ -1014,12 +1011,6 @@
       font-size: 10px;
       border-radius: 3px;
       color: var(--text);
-    }
-
-    @media (max-width: 768px) {
-      .game-mode-entry {
-        display: none;
-      }
     }
 
     .key-hint kbd {
@@ -1357,6 +1348,82 @@
         font-size: 15px;
       }
     }
+    :root {
+      --edge: clamp(16px, 5vw, 60px);
+      --control-inset: clamp(8px, 3vh, 28px);
+      --rail: calc(var(--control-inset) + 48px);
+    }
+    .slides-wrapper {
+      position: fixed;
+      inset: var(--rail) 0 var(--rail);
+      height: auto;
+    }
+    .slide {
+      height: 100%;
+      align-items: flex-start;
+      padding: 16px var(--edge);
+      overflow-y: auto;
+      overscroll-behavior-y: contain;
+    }
+    .slide-counter, .hire-cta-fixed { top: var(--control-inset); min-height: 44px; }
+    .hire-cta-fixed, .game-mode-entry { left: var(--edge); }
+    .key-hint, .slide-counter { right: var(--edge); }
+    .key-hint, .game-mode-entry { bottom: var(--control-inset); min-height: 44px; }
+    .slide-counter { display: flex; align-items: center; gap: 6px; }
+    .slide-counter button {
+      width: 44px;
+      height: 44px;
+      font: 20px var(--font-mono);
+      color: var(--text);
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 50%;
+      cursor: pointer;
+    }
+    .slide-counter button:disabled { color: var(--text-light); cursor: default; }
+    .slide-counter button:enabled:is(:hover, :focus-visible) { color: white; background: var(--text); }
+    .project-header { flex-wrap: wrap; }
+    .project-name { flex: none; }
+    .skill-group, .skill-tag { min-width: 0; }
+    .legal-links { align-items: center; }
+    .hero-link, .founder-link, .contact-secondary a, .legal-links a, .badge, .visit-btn, .hero-cta {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+    }
+    .badge-play { margin: 0; }
+    .hero-links, .founder-links, .contact-secondary, .project-actions { row-gap: 2px; }
+    .contact-content .section-label { margin: 0; }
+    .contact-content { gap: clamp(14px, 3vh, 32px); }
+    @media (max-width: 960px) {
+      .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 620px) {
+      .projects-grid { grid-template-columns: 1fr; }
+      .hero-content { gap: 18px; }
+      .contact-action, .project-card { padding: 16px; }
+      .skills-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    /* Match the minimum screen size for Game Mode. */
+    @media (max-width: 899px), (max-height: 499px) {
+      .game-mode-entry, .key-hint { display: none; }
+      .slides-wrapper { bottom: 0; }
+      .slide { padding-bottom: max(24px, env(safe-area-inset-bottom)); }
+    }
+    @media (max-height: 480px) {
+      .hero-content, .about-layout, .founder-layout { gap: 12px; }
+      .hero-links { flex-direction: row; }
+      .section-label, .section-title { margin-bottom: 12px; }
+      .hero-name { font-size: 36px; }
+      .slide { padding-top: 8px; }
+      .hero-cta { margin-top: 0; }
+      .hero-tagline { font-size: 15px; }
+      .hero-content { gap: 8px; }
+    }
+    @media (pointer: coarse) {
+      .cursor-dot, .cursor-ring, .key-hint, .game-shortcut { display: none; }
+      html, body { cursor: auto; }
+    }
   </style>
 </head>
 <body>
@@ -1387,10 +1454,12 @@
   </a>
 
   <!-- Slide Counter -->
-  <div class="slide-counter">
-    <span class="current" id="counterCurrent">01</span>
+  <div class="slide-counter" role="group" aria-label="Slide navigation">
+    <button id="previousSlide" aria-label="Previous slide" disabled>←</button>
+    <span class="current" id="counterCurrent" aria-live="polite">01</span>
     <span>/</span>
     <span id="counterTotal">06</span>
+    <button id="nextSlide" aria-label="Next slide">→</button>
   </div>
 
   <!-- Keyboard Hint -->
@@ -1400,7 +1469,7 @@
 
   <!-- Game Mode entry: discoverable HUD-style link -->
   <a href="/play" class="game-mode-entry" data-hover>
-    // PRESS <kbd>G</kbd> FOR GAME MODE
+    <span class="game-shortcut">// PRESS <kbd>G</kbd> FOR</span> GAME MODE
   </a>
 
   <!-- Slides -->
@@ -1525,7 +1594,7 @@
               <div class="project-name"><img class="project-logo" src="assets/logos/hrdex.webp" width="36" height="36" alt="" loading="lazy" decoding="async"><span>HRDex</span></div>
               <div class="project-tag coral">Productivity</div>
             </div>
-            <div class="project-desc">Leave approvals, attendance tracking and payslips, managed through chat apps like Telegram, Slack and WhatsApp. No app downloads.</div>
+            <div class="project-desc">Leave approvals, attendance tracking and payslips, managed through Telegram and WhatsApp.</div>
             <div class="project-actions">
               
               <a href="https://hrdex.co/" target="_blank" rel="noopener" class="visit-btn" data-hover>Visit site <span aria-hidden="true">→</span></a>
@@ -1775,7 +1844,7 @@
     // ==================
     const onboarding = document.getElementById('onboarding');
     let onboardingDismissed = false;
-    const isMobile = window.matchMedia('(max-width: 900px)').matches || 'ontouchstart' in window;
+    const isMobile = window.matchMedia('(pointer: coarse)').matches;
 
     if (isMobile) {
       document.getElementById('onboardingDesktop').style.display = 'none';
@@ -1797,7 +1866,6 @@
     // ==================
     const dot = document.getElementById('cursorDot');
     const ring = document.getElementById('cursorRing');
-    if (isMobile) { dot.style.display = 'none'; ring.style.display = 'none'; }
     let mouseX = 0, mouseY = 0;
     let ringX = 0, ringY = 0;
 
@@ -1832,6 +1900,11 @@
     const counterCurrent = document.getElementById('counterCurrent');
     let currentSlide = 0;
     let isTransitioning = false;
+    const previous = document.getElementById('previousSlide');
+    const next = document.getElementById('nextSlide');
+    previous.addEventListener('click', () => goToSlide(currentSlide - 1));
+    next.addEventListener('click', () => goToSlide(currentSlide + 1));
+    slides.forEach((slide, index) => { slide.inert = index !== currentSlide; });
 
     function goToSlide(index) {
       if (!onboardingDismissed) { dismissOnboarding(); return; }
@@ -1845,7 +1918,11 @@
         el.style.animation = 'none';
       });
 
+      slides[currentSlide].inert = true;
       currentSlide = index;
+      slides[currentSlide].inert = false;
+      previous.disabled = index === 0;
+      next.disabled = index === slides.length - 1;
       wrapper.style.transform = `translateX(-${currentSlide * 100}vw)`;
 
       // Retrigger animations
@@ -1861,11 +1938,12 @@
     }
 
     // Touch swipe support (mobile)
-    let touchStartX = 0;
+    let touchStartX = 0, touchStartY = 0;
     let touchInsideExp = false;
 
     wrapper.addEventListener('touchstart', (e) => {
       touchStartX = e.changedTouches[0].screenX;
+      touchStartY = e.changedTouches[0].screenY;
       touchInsideExp = e.target.closest('.exp-list') !== null;
     }, { passive: true });
 
@@ -1874,7 +1952,8 @@
       if (touchInsideExp) { touchInsideExp = false; return; }
 
       const diffX = touchStartX - e.changedTouches[0].screenX;
-      if (Math.abs(diffX) > 50) {
+      const diffY = touchStartY - e.changedTouches[0].screenY;
+      if (Math.abs(diffX) > 50 && Math.abs(diffX) > Math.abs(diffY)) {
         if (diffX > 0) goToSlide(currentSlide + 1);
         else goToSlide(currentSlide - 1);
       }
@@ -1884,6 +1963,7 @@
     let wheelLocked = false;
 
     document.addEventListener('wheel', (e) => {
+      if (e.ctrlKey) return;
       // Let a tall slide (the products grid on a short window) scroll vertically
       const sl = e.target.closest && e.target.closest('.slide');
       if (sl && Math.abs(e.deltaY) > Math.abs(e.deltaX) && sl.scrollHeight > sl.clientHeight) return;
@@ -1936,12 +2016,13 @@
       } else if (e.key === 'ArrowLeft') {
         e.preventDefault();
         goToSlide(currentSlide - 1);
-      } else if (e.key === 'ArrowDown') {
+      } else if (['ArrowDown', 'ArrowUp', 'PageDown', 'PageUp', 'Home', 'End'].includes(e.key)) {
         e.preventDefault();
-        if (currentSlide === 2) selectExp(activeExp + 1);
-      } else if (e.key === 'ArrowUp') {
-        e.preventDefault();
-        if (currentSlide === 2) selectExp(activeExp - 1);
+        const slide = slides[currentSlide];
+        const page = slide.clientHeight * 0.9;
+        const offset = {ArrowDown: 60, ArrowUp: -60, PageDown: page, PageUp: -page,
+          Home: -slide.scrollHeight, End: slide.scrollHeight};
+        slide.scrollBy(0, offset[e.key]);
       }
     });
 

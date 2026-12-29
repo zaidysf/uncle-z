@@ -55,6 +55,15 @@
     .footer-legal a { color: var(--text-muted); border-bottom: none; margin-right: 16px; }
     .footer-legal a:hover { color: var(--text); }
     .callout { background: var(--bg-alt); border-left: 3px solid var(--coral); padding: 16px 20px; margin: 24px 0; border-radius: 0 6px 6px 0; }
+    .wrap { overflow-wrap: anywhere; }
+    .footer-legal { display: flex; flex-wrap: wrap; gap: 2px 18px; }
+    .nav a, .footer-legal a { display: inline-flex; align-items: center; min-height: 44px; margin: 0; }
+    @media (max-width: 600px), (max-height: 480px) {
+      .wrap { padding: 20px clamp(16px, 5vw, 32px) 48px; }
+      .nav, .meta { margin-bottom: 28px; }
+      h2 { margin-top: 32px; }
+      .footer-legal { margin-top: 48px; padding-top: 16px; }
+    }
   </style>
 </head>
 <body>
