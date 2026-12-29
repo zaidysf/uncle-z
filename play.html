@@ -1747,16 +1747,74 @@
     .bg-video { display: none; }
   }
 
-  /* Mobile */
-  @media (max-width: 768px) {
-    .stage { padding: 4vh 5vw; }
-    .main { grid-template-columns: 1fr; gap: 24px; }
-    .menu { justify-self: end; }
-    .content-panel { grid-template-columns: 1fr; gap: 24px; }
-    .skills-grid { grid-template-columns: 1fr; }
-    .preview { display: none; }
-    .bottom-bar { font-size: 9px; }
-    .menu-item.active::after { right: -22px; }
+  /* Keep the exit reachable even with the address bar open in landscape. */
+  .rotate-prompt { overflow-y: auto; align-items: flex-start; }
+  .rotate-content { width: 100%; margin-block: auto; padding: 24px 16px; }
+  .rotate-content a { min-height: 44px; }
+  .rotate-title { font-size: clamp(24px, 8vw, 32px); }
+  @media (max-height: 499px) {
+    .rotate-content { padding-block: 12px; max-width: 520px; }
+    .rotate-icon { width: 54px; height: 54px; margin-bottom: 8px; }
+    .rotate-rec { margin-bottom: 8px; }
+    .rotate-title { font-size: 24px; }
+    .rotate-content a { margin-top: 12px !important; }
+  }
+
+  /* Keep the title and preview beside the independently scrollable menu. */
+  .stage {
+    height: 100dvh;
+    padding-block: clamp(12px, 4vh, 64px);
+    grid-template-columns: 46% 54%;
+    grid-template-rows: auto minmax(0, 1fr) minmax(0, 1fr) auto;
+    row-gap: 10px;
+  }
+  .top-bar, .bottom-bar { grid-column: 1 / -1; align-items: center; }
+  .bottom-bar { grid-row: 4; }
+  .main { display: contents; }
+  .title-block { grid-area: 2 / 1; max-width: 100%; }
+  .scene-title { font-size: min(5.9vw, 14vh, 110px); }
+  .title-block:has(.rec-line) .scene-title { font-size: min(9vw, 14vh, 120px); }
+  .preview {
+    grid-area: 3 / 1;
+    align-self: end;
+    position: static;
+    max-width: 100%;
+    max-height: 100%;
+    overflow: auto;
+    overflow-wrap: anywhere;
+    pointer-events: auto;
+  }
+  .right-content {
+    grid-area: 2 / 2 / 4 / 3;
+    justify-self: end;
+    align-self: end;
+    min-height: 0;
+    max-height: 100%;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    padding: 10px 32px 12px 14px;
+  }
+  .right-content > * { flex-shrink: 0; max-width: 100%; }
+  .menu-item, .vk-trigger, .game-stepper, .stepper-arrow, .vk-action,
+  .audio-toggle, #creditsBtn, .credits-box .close { min-height: 44px; }
+  .menu-item { display: block; padding-block: max(5px, (44px - 1.25em) / 2); }
+  .menu-item .tag, .menu-item .tag.tag-value { font-size: max(10px, .4em); }
+  .game-stepper { padding-block: 0; }
+  .stepper-arrow { display: grid; place-items: center; min-width: 44px; }
+  .audio-toggle, #creditsBtn, .credits-box .close { display: inline-block; padding-block: 14px; }
+  .credits-box, .vk-content { max-height: 100%; overflow-y: auto; }
+  @media (max-height: 650px) {
+    .stage { padding-block: 10px; row-gap: 4px; }
+    .right-content { gap: 8px; }
+    .gta-billboard { padding: 12px; margin-bottom: 4px; }
+    .gta-billboard-header { margin-bottom: 6px; }
+    .gta-billboard-title { font-size: 32px; }
+    .vk-modal, .credits-modal { padding: 8px; }
+    .vk-label, .vk-keyboard, .vk-display { margin-bottom: 6px; }
+    .vk-display { min-height: 42px; max-height: 60px; font-size: 16px; padding: 8px; }
+    .vk-validation { margin: 0 auto 6px; }
+    .vk-keyboard { gap: 3px; }
+    .credits-box { padding-block: 20px; }
   }
 </style>
 </head>
@@ -1848,10 +1906,9 @@
         <kbd>ESC</kbd> BACK
       </div>
     </div>
+    <!-- Hover preview -->
+    <div class="preview" id="preview"></div>
   </div>
-
-  <!-- Hover preview -->
-  <div class="preview" id="preview"></div>
 
   <!-- Start overlay -->
   <div class="start-overlay" id="startOverlay">
@@ -1909,7 +1966,7 @@
       { logo: 'quay', name: 'Quay',        tag: 'Dev Tools',          url: 'https://quay.uncle-z.com/',                 desc: 'Native cross-platform database client for 20+ engines — SQL, MongoDB, Redis and more, with SSH tunneling and prod-tag confirmations.' },
       { logo: 'zaditos', name: 'ZaditOS',     tag: 'F&B · POS',          url: 'https://zadit.cloud/',                      desc: 'Sell, track stock, buy from suppliers and keep the books for your business, in one workspace.' },
       { logo: 'knurl', name: 'Knurl',       tag: 'CMMS · SaaS',        url: 'https://knurl.work/',                       desc: 'Simple, mobile-first work-order app for the team that keeps your building running. Works offline. No per-user pricing.' },
-      { logo: 'hrdex', name: 'HRDex',       tag: 'Productivity',       url: 'https://hrdex.co/',                         desc: 'Leave approvals, attendance tracking and payslips, managed through chat apps like Telegram, Slack and WhatsApp.' },
+      { logo: 'hrdex', name: 'HRDex',       tag: 'Productivity',       url: 'https://hrdex.co/',                         desc: 'Leave approvals, attendance tracking and payslips, managed through Telegram and WhatsApp.' },
       { logo: 'pakem', name: 'Pakem',       tag: 'Restaurants · SaaS', url: 'https://pakem.uncle-z.com/',                desc: 'Admin panel for cafés, restaurants and chains: SOP workflows, users and roles, and every store in one place.' },
       { logo: 'spliteasy', name: 'SplitEasy',   tag: 'Utilities',          url: 'https://spliteasy.uncle-z.com/',            desc: 'Snap the receipt, mark who had what, and every friend gets their own link with their share. On the App Store and Google Play.' },
       { logo: 'toolzpad', name: 'ToolzPad',    tag: 'Utilities',          url: 'https://toolzpad.uncle-z.com/',             desc: 'OCR, QR codes, file converter, passwords, invoices, JSON and more in one private app. iPhone and Mac.' },
@@ -2637,7 +2694,7 @@
 
     // Physical keyboard typing while VK is open
     document.addEventListener('keydown', (e) => {
-      if (!vkModal.classList.contains('show')) return;
+      if (document.getElementById('rotatePrompt').offsetHeight || !vkModal.classList.contains('show')) return;
       e.stopPropagation();
       if (e.key === 'Escape') { e.preventDefault(); closeVK(false); return; }
       if (e.key === 'Enter')  { e.preventDefault(); closeVK(true); return; }
@@ -2826,6 +2883,7 @@
     // KEYBOARD
     // ============================================
     document.addEventListener('keydown', (e) => {
+      if (document.getElementById('rotatePrompt').offsetHeight) return;
       if (!started && (e.key === 'Enter' || e.key === ' ')) {
         e.preventDefault();
         startExperience();
