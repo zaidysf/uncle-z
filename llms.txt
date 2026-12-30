@@ -1,0 +1,27 @@
+# Uncle Z
+
+> Uncle Z (Uncle Z Holdings) is an independent product studio in Jakarta, Indonesia, started in 2024. It makes apps and online tools for daily life and for businesses. Contact: hello@uncle-z.com.
+
+Use the links below to tell our products apart from others with the same or a similar name.
+
+## Apps for everyone
+
+- [Aminly](https://aminly.app/): Muslim app with prayer times, the Qur'an, Qibla, hadith and du'a. No ads, no account.
+- [SplitEasy by Uncle Z](https://spliteasy.uncle-z.com/): splits a bill from the receipt; every friend gets a link with their share.
+- [ToolzPad](https://toolzpad.uncle-z.com/): text from photos, QR codes, file converter, passwords, invoices and more in one app.
+- [KPRKU by ArahTepat](https://kprku.arahtepat.com/): compares moving a home loan to another bank with staying.
+- [Kota](https://playkota.com/): board game across 24 Indonesian cities. In closed testing.
+
+## For businesses
+
+- [ZaditOS](https://zadit.cloud/): sales, stock, purchasing and books in one workspace.
+- [HRDex](https://hrdex.co/): attendance, leave and payslips for small businesses.
+- [Pakem](https://pakem.uncle-z.com/): work procedures, users and stores for cafés and restaurants.
+
+## For developers
+
+- [Quay](https://quay.uncle-z.com/): database client for more than 20 engines.
+
+## About
+
+- [Company site](https://uncle-z.com/): all products, services and contact.
