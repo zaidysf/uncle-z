@@ -1,27 +1,33 @@
 # Uncle Z
 
-> Uncle Z (Uncle Z Holdings) is an independent product studio in Jakarta, Indonesia, started in 2024. It makes apps and online tools for daily life and for businesses. Contact: hello@uncle-z.com.
+> Uncle Z (Uncle Z Holdings) is an independent product studio in Jakarta, Indonesia, started in 2024 and led by Zaid Yasyaf. It makes and looks after 13 apps for everyday life and for businesses. Contact: hello@uncle-z.com.
 
 Use the links below to tell our products apart from others with the same or a similar name.
 
 ## Apps for everyone
 
-- [Aminly](https://aminly.app/): Muslim app with prayer times, the Qur'an, Qibla, hadith and du'a. No ads, no account.
-- [SplitEasy by Uncle Z](https://spliteasy.uncle-z.com/): splits a bill from the receipt; every friend gets a link with their share.
-- [ToolzPad](https://toolzpad.uncle-z.com/): text from photos, QR codes, file converter, passwords, invoices and more in one app.
-- [KPRKU by ArahTepat](https://kprku.arahtepat.com/): compares moving a home loan to another bank with staying.
-- [Kota](https://playkota.com/): board game across 24 Indonesian cities. In closed testing.
+- [Aminly](https://aminly.app/): Prayer times and adhan, the Qur’an, qibla and du’a in one app. Free, with no ads and no account. iPhone, Android, Huawei, Mac and Windows.
+- [SplitEasy by Uncle Z](https://spliteasy.uncle-z.com/): Take a photo of the receipt, mark who had what and send each friend their share by link. Free for any number of people. iPhone and Android.
+- [KPRKU by ArahTepat](https://kprku.arahtepat.com/): The net saving of moving your home loan to another bank. Web and iPhone, in Indonesian. The simulation is free in the browser.
+- [ToolzPad](https://toolzpad.uncle-z.com/): QR codes, file converter, passwords and invoices in one app. iPhone and Mac.
+- [Skoru](https://skoru.club/): Score 13 sports and share a live link with friends. Web app and Android.
+- [Kota](https://playkota.com/en): A board game about 24 Indonesian cities for 2 to 6 players. In closed testing on Android and iPhone.
 
 ## For businesses
 
-- [ZaditOS](https://zadit.cloud/): sales, stock, purchasing and books in one workspace.
-- [HRDex](https://hrdex.co/): attendance, leave and payslips for small businesses.
-- [Pakem](https://pakem.uncle-z.com/): work procedures, users and stores for cafés and restaurants.
+- [Santura](https://santura.app/): A restaurant POS with a kitchen screen for food stalls, cafés and restaurants. The same dish from several orders is cooked in one go. In Indonesian.
+- [ZaditOS](https://zadit.cloud/en/): Manage sales, stock, production and business finances in one workspace. In the browser. Access by application.
+- [HRDex](https://hrdex.co/): Attendance and leave over WhatsApp for shift-run shops. The owner sees at once who is in. Over WhatsApp and Telegram.
+- [Pakem](https://pakem.uncle-z.com/): Opening and closing checklists with photo proof. For cafés and restaurants with more than one outlet.
+- [Knurl](https://knurl.work/): Work orders with photo proof for building maintenance teams. 14-day trial.
+- [Runa](https://runa.uncle-z.com/): A voice and text assistant for your business's customers. Just starting. In Indonesian.
 
 ## For developers
 
-- [Quay](https://quay.uncle-z.com/): database client for more than 20 engines.
+- [Quay](https://quay.uncle-z.com/): A database client for more than 20 engines. macOS, Windows and Linux.
 
 ## About
 
-- [Company site](https://uncle-z.com/): all products, services and contact.
+- [Company site](https://uncle-z.com/): all products and contact. Indonesian: https://uncle-z.com/id/
+- [Terms](https://uncle-z.com/terms), [Privacy](https://uncle-z.com/privacy), [Refunds](https://uncle-z.com/refund)
+- [Services](https://book.uncle-z.com): development work with a fixed scope and price.
