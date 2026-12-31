@@ -16,7 +16,7 @@ Use the links below to tell our products apart from others with the same or a si
 ## For businesses
 
 - [Santura](https://santura.app/): A restaurant POS with a kitchen screen for food stalls, cafés and restaurants. The same dish from several orders is cooked in one go. In Indonesian.
-- [ZaditOS](https://zadit.cloud/en/): Manage sales, stock, production and business finances in one workspace. In the browser. Access by application.
+- [ZaditOS](https://zadit.cloud/en/): One ERP for sales, purchasing, stock, production and accounting, with the POS included. In the browser. Access by application.
 - [HRDex](https://hrdex.co/): Attendance and leave over WhatsApp for shift-run shops. The owner sees at once who is in. Over WhatsApp and Telegram.
 - [Pakem](https://pakem.uncle-z.com/): Opening and closing checklists with photo proof. For cafés and restaurants with more than one outlet.
 - [Knurl](https://knurl.work/): Work orders with photo proof for building maintenance teams. 14-day trial.
@@ -30,5 +30,5 @@ Use the links below to tell our products apart from others with the same or a si
 
 - [Company site](https://uncle-z.com/): all products and contact. Indonesian: https://uncle-z.com/id/
 - [Terms](https://uncle-z.com/terms), [Privacy](https://uncle-z.com/privacy), [Refunds](https://uncle-z.com/refund)
-- [Services](https://book.uncle-z.com): development work with a fixed scope and price.
+- [Software for your company](https://cal.com/uncle-z/quick-chat): we also build software for other companies, with a fixed scope and price. Book a free 15-minute call or write to hello@uncle-z.com.
 - Company accounts: [Instagram](https://www.instagram.com/unclez.holdings/), [YouTube](https://www.youtube.com/channel/UC-iAlHBRdupFugAOksZViRg), [Facebook](https://www.facebook.com/61595906434027), [Threads](https://www.threads.com/@unclez.holdings), [TikTok](https://www.tiktok.com/@unclez.holdings), [LinkedIn](https://www.linkedin.com/company/unclez-holdings)
