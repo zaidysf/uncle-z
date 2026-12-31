@@ -360,6 +360,9 @@ ul {
 .shot.card img {
   border-radius: 0.6rem;
 }
+.shot.s-zaditos img {
+  max-width: none;
+}
 .shot figcaption {
   margin-top: 0.6rem;
   font-size: 0.9rem;
@@ -676,6 +679,9 @@ ul {
   }
   .shot.card img {
     max-width: 26rem;
+  }
+  .shot.s-zaditos .frame {
+    padding: 1.5rem;
   }
   .shot.card .frame {
     padding-bottom: 2.5rem;
