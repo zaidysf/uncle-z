@@ -13,14 +13,21 @@
 <meta property="og:title" content="uncle-z — GAME MODE">
 <meta property="og:description" content="uncle-z GAME MODE — an interactive studio menu. Press start.">
 <meta property="og:url" content="https://uncle-z.com/play">
-<meta property="og:image" content="https://uncle-z.com/assets/og-image.png">
+<meta property="og:image" content="https://uncle-z.com/assets/og-home-en.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="uncle-z GAME MODE — an interactive studio menu. Press start.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Russo+One&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/games.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "uncle-z — GAME MODE",
+  "url": "https://uncle-z.com/play",
+  "inLanguage": "en"
+}
+</script>
 <style>
   *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
 
@@ -1411,6 +1418,8 @@
   }
 
   .boot-title {
+    margin: 0;
+    font-weight: 400;
     font-family: 'Bungee', cursive;
     font-style: italic;
     font-size: clamp(44px, 8vw, 110px);
@@ -1858,7 +1867,7 @@
         <span class="boot-rec-dot"></span>
         <span>NOW LOADING</span>
       </div>
-      <div class="boot-title">GAME MODE</div>
+      <h1 class="boot-title">GAME MODE</h1>
       <div class="boot-progress-wrap">
         <div class="boot-progress" id="bootProgress"></div>
         <div class="boot-progress-percent" id="bootPercent">0%</div>
@@ -1974,6 +1983,11 @@
       { logo: 'kota', name: 'Kota',        tag: 'Games · Testing',    url: 'https://playkota.com/en',               desc: 'Play a board game across 24 Indonesian cities, or play Ludo. Take turns on one device or join friends online. In closed testing on Android, iPhone and iPad.' },
       { logo: 'zclawd', name: 'ZClawd',      tag: 'AI · Open Source',   url: 'https://github.com/zaidysf/zclawd',         desc: 'Always-on AI assistant powered by Claude Code — open-source OpenClaw alternative with Telegram and long-term memory.' }
     ];
+
+    function productLogo(product) {
+      const extension = product.logo === 'aminly' ? 'png' : 'webp';
+      return `assets/logos/${product.logo}.${extension}`;
+    }
 
     const SKILLS = [
       { group: 'Languages',        items: ['PHP / Laravel','TypeScript','Node.js','Go','Swift','Dart'] },
@@ -2226,7 +2240,7 @@
         <div class="right-content scene">
           <div class="menu" id="menuList">
             ${PRODUCTS.map((p, i) => `
-              <div class="menu-item" data-index="${i}" data-action="product:${i}"><img class="menu-logo" src="assets/logos/${p.logo}.webp" width="30" height="30" alt="">${p.name.toUpperCase()} <span class="tag">${p.tag}</span><span class="ext-icon">↗</span></div>
+              <div class="menu-item" data-index="${i}" data-action="product:${i}"><img class="menu-logo" src="${productLogo(p)}" width="30" height="30" alt="">${p.name.toUpperCase()} <span class="tag">${p.tag}</span><span class="ext-icon">↗</span></div>
             `).join('')}
             <div class="menu-item" data-action="back" style="margin-top:12px;font-size:0.7em;color:var(--coral);">◀ BACK</div>
           </div>
@@ -2237,7 +2251,7 @@
         setTimeout(() => window.open(p.url, '_blank', 'noopener,noreferrer'), 250);
       });
       handlers.push(() => goBack());
-      const previews = PRODUCTS.map(p => ({ tag: `<img class="menu-logo" src="assets/logos/${p.logo}.webp" width="22" height="22" alt="" style="width:22px;height:22px;margin-right:8px">${p.name} · ${p.tag}`, text: `${p.desc}  →  ${p.url}` }));
+      const previews = PRODUCTS.map(p => ({ tag: `<img class="menu-logo" src="${productLogo(p)}" width="22" height="22" alt="" style="width:22px;height:22px;margin-right:8px">${p.name} · ${p.tag}`, text: `${p.desc}  →  ${p.url}` }));
       previews.push({ tag: 'BACK', text: 'Return to main menu.' });
       hookMenu(handlers, previews);
     }

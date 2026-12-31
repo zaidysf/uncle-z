@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uncle Z: aplikasi buatan sendiri dari Jakarta</title>
+<meta name="description" content="Uncle Z adalah studio produk independen di Jakarta. Lihat 13 aplikasi kami, dari Aminly sampai ZaditOS, dan cara menghubungi kami.">
+<link rel="canonical" href="https://uncle-z.com/id/">
+<link rel="alternate" hreflang="en" href="https://uncle-z.com/">
+<link rel="alternate" hreflang="id" href="https://uncle-z.com/id/">
+<link rel="alternate" hreflang="x-default" href="https://uncle-z.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Uncle Z">
+<meta property="og:title" content="Uncle Z: aplikasi buatan sendiri dari Jakarta">
+<meta property="og:description" content="Uncle Z adalah studio produk independen di Jakarta. Lihat 13 aplikasi kami, dari Aminly sampai ZaditOS, dan cara menghubungi kami.">
+<meta property="og:url" content="https://uncle-z.com/id/">
+<meta property="og:image" content="https://uncle-z.com/assets/og-home-id.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aplikasi buatan Uncle Z, dari Jakarta.">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" href="/favicon.png" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/hanken-grotesk-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://uncle-z.com/#organization",
+   "name": "Uncle Z",
+   "alternateName": [
+    "uncle-z",
+    "Uncle Z Holdings"
+   ],
+   "url": "https://uncle-z.com/",
+   "logo": "https://uncle-z.com/favicon.png",
+   "email": "hello@uncle-z.com",
+   "foundingDate": "2024",
+   "founder": {
+    "@type": "Person",
+    "name": "Zaid Yasyaf"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Jakarta",
+    "addressCountry": "ID"
+   },
+   "sameAs": [
+    "https://github.com/zaidysf",
+    "https://linkedin.com/in/zaidysf"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "name": "Uncle Z",
+   "url": "https://uncle-z.com/",
+   "inLanguage": "id",
+   "publisher": {
+    "@id": "https://uncle-z.com/#organization"
+   }
+  },
+  {
+   "@type": "ItemList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Aminly",
+     "url": "https://aminly.app/id/",
+     "description": "Waktu shalat dan adzan, Al-Qur’an, kiblat, dan doa dalam satu aplikasi. Gratis, tanpa iklan, tanpa akun."
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Santura",
+     "url": "https://santura.app/",
+     "description": "Aplikasi kasir restoran dengan layar dapur, untuk warung, kafe dan rumah makan. Pesanan yang sama dari beberapa nota dimasak sekali."
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "SplitEasy",
+     "url": "https://spliteasy.uncle-z.com/id/",
+     "description": "Foto struknya, tandai siapa makan apa, lalu kirim bagian tiap teman lewat tautan. Gratis, berapa pun orangnya."
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "ZaditOS",
+     "url": "https://zadit.cloud/",
+     "description": "Kelola penjualan, stok, produksi, dan keuangan usaha Anda dalam satu sistem."
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "HRDex",
+     "url": "https://hrdex.co/id",
+     "description": "Absen dan cuti lewat WhatsApp untuk toko yang pakai shift. Pemilik langsung melihat siapa yang sudah datang."
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "KPRKU by ArahTepat",
+     "url": "https://kprku.arahtepat.com/",
+     "description": "Hitung hemat bersih take over KPR sebelum pindah bank."
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "Pakem",
+     "url": "https://pakem.uncle-z.com/id/",
+     "description": "Ceklis buka dan tutup outlet dengan bukti foto."
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "name": "Knurl",
+     "url": "https://knurl.work/id/",
+     "description": "Work order dengan bukti foto untuk tim perawatan gedung."
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "name": "Skoru",
+     "url": "https://skoru.club/id/",
+     "description": "Catat skor 13 olahraga dan bagikan tautannya ke teman."
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "name": "ToolzPad",
+     "url": "https://toolzpad.uncle-z.com/id/",
+     "description": "Kode QR, konversi file, kata sandi, dan invoice sekaligus."
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "name": "Kota",
+     "url": "https://playkota.com/",
+     "description": "Permainan papan tentang 24 kota Indonesia, 2 sampai 6 pemain."
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "name": "Quay",
+     "url": "https://quay.uncle-z.com/id/",
+     "description": "Database client untuk lebih dari 20 engine."
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "name": "Runa",
+     "url": "https://runa.uncle-z.com/",
+     "description": "Asisten suara dan teks untuk pelanggan bisnis Anda."
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Langsung ke isi</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/id/" aria-label="Uncle Z"><img src="/assets/uncle-z-mark.svg" fetchpriority="high" width="28" height="27" alt=""><span>Uncle Z</span></a>
+    <nav class="nav" aria-label="Bagian halaman"><a href="#aplikasi">Aplikasi</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a></nav>
+    <a class="btn line lang" href="/" hreflang="en" lang="en">English</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1>Aplikasi buatan Uncle Z, dari Jakarta.</h1>
+        <p class="lead">Uncle Z adalah studio produk independen. Kami membuat dan merawat sendiri 13 aplikasi untuk ibadah, urusan uang, dan usaha.</p>
+        <div class="btns">
+          <a class="btn main" href="#aplikasi">Lihat aplikasinya</a>
+          <a class="btn line" href="#kontak">Hubungi kami</a>
+        </div>
+      </div>
+      <nav class="shelf" aria-label="Semua aplikasi Uncle Z"><ul>
+          <li><a href="#aminly"><img class="ic" fetchpriority="high" src="/assets/icons/aminly.webp" srcset="/assets/icons/aminly-80.webp 80w, /assets/icons/aminly.webp 192w" sizes="72px" width="72" height="72" alt=""><span>Aminly</span></a></li>
+          <li><a href="#santura"><img class="ic" src="/assets/icons/santura.webp" srcset="/assets/icons/santura-80.webp 80w, /assets/icons/santura.webp 192w" sizes="72px" width="72" height="72" alt=""><span>Santura</span></a></li>
+          <li><a href="#spliteasy"><img class="ic" src="/assets/icons/spliteasy.webp" srcset="/assets/icons/spliteasy-80.webp 80w, /assets/icons/spliteasy.webp 192w" sizes="72px" width="72" height="72" alt=""><span>SplitEasy</span></a></li>
+          <li><a href="#zaditos"><img class="ic" src="/assets/icons/zaditos.webp" srcset="/assets/icons/zaditos-80.webp 80w, /assets/icons/zaditos.webp 192w" sizes="72px" width="72" height="72" alt=""><span>ZaditOS</span></a></li>
+          <li><a href="#hrdex"><img class="ic" src="/assets/icons/hrdex.webp" srcset="/assets/icons/hrdex-80.webp 80w, /assets/icons/hrdex.webp 192w" sizes="72px" width="72" height="72" alt=""><span>HRDex</span></a></li>
+          <li><a href="#kprku"><img class="ic" src="/assets/icons/kprku.webp" srcset="/assets/icons/kprku-80.webp 80w, /assets/icons/kprku.webp 192w" sizes="72px" width="72" height="72" alt=""><span>KPRKU</span></a></li>
+          <li><a href="#pakem"><img class="ic" src="/assets/icons/pakem.webp" srcset="/assets/icons/pakem-80.webp 80w, /assets/icons/pakem.webp 192w" sizes="72px" width="72" height="72" alt=""><span>Pakem</span></a></li>
+          <li><a href="#knurl"><img class="ic" src="/assets/icons/knurl.webp" srcset="/assets/icons/knurl-80.webp 80w, /assets/icons/knurl.webp 192w" sizes="72px" width="72" height="72" alt=""><span>Knurl</span></a></li>
+          <li><a href="#skoru"><img class="ic" src="/assets/icons/skoru.webp" srcset="/assets/icons/skoru-80.webp 80w, /assets/icons/skoru.webp 192w" sizes="72px" width="72" height="72" alt=""><span>Skoru</span></a></li>
+          <li><a href="#toolzpad"><img class="ic" src="/assets/icons/toolzpad.webp" srcset="/assets/icons/toolzpad-80.webp 80w, /assets/icons/toolzpad.webp 192w" sizes="72px" width="72" height="72" alt=""><span>ToolzPad</span></a></li>
+          <li><a href="#kota"><img class="ic" src="/assets/icons/kota.webp" srcset="/assets/icons/kota-80.webp 80w, /assets/icons/kota.webp 192w" sizes="72px" width="72" height="72" alt=""><span>Kota</span></a></li>
+          <li><a href="#quay"><img class="ic" src="/assets/icons/quay.webp" srcset="/assets/icons/quay-80.webp 80w, /assets/icons/quay.webp 192w" sizes="72px" width="72" height="72" alt=""><span>Quay</span></a></li>
+          <li><a href="#runa"><img class="ic" src="/assets/icons/runa.webp" srcset="/assets/icons/runa-80.webp 80w, /assets/icons/runa.webp 192w" sizes="72px" width="72" height="72" alt=""><span>Runa</span></a></li>
+        </ul></nav>
+    </div>
+  </section>
+
+  <section class="band" id="aplikasi">
+    <div class="wrap">
+      <h2>Untuk sehari-hari</h2>
+      <article class="feat" id="aminly">
+        <div class="feat-text">
+          <div class="feat-head">
+            <img class="ic" src="/assets/icons/aminly.webp" srcset="/assets/icons/aminly-80.webp 80w, /assets/icons/aminly.webp 192w" sizes="56px" width="56" height="56" alt="" loading="lazy" decoding="async">
+            <div><h3>Aminly</h3><p class="kind">Aplikasi Muslim</p></div>
+          </div>
+          <p class="say">Waktu shalat dan adzan, Al-Qur’an, kiblat, dan doa dalam satu aplikasi. Gratis, tanpa iklan, tanpa akun.</p>
+          <p class="where">iPhone, Android, Huawei, Mac, dan Windows</p>
+          <div class="btns">
+            <a class="btn main" href="https://aminly.app/id/" rel="noopener">Buka aminly.app</a>
+            <a class="btn line" href="https://apps.apple.com/id/app/aminly-quran-prayer-times/id6770505277" rel="noopener">App Store</a>
+            <a class="btn line" href="https://play.google.com/store/apps/details?id=app.aminly.mobile" rel="noopener">Google Play</a>
+            <a class="btn line" href="https://appgallery.huawei.com/app/C119327801" rel="noopener">AppGallery</a>
+          </div>
+        </div>
+        <figure class="shot phone s-aminly">
+          <div class="frame">
+            <img src="/assets/screens/aminly-id.webp" srcset="/assets/screens/aminly-id-400.webp 400w, /assets/screens/aminly-id.webp 600w" sizes="(max-width: 430px) calc(100vw - 64px), 320px" width="600" height="860" alt="Layar utama Aminly: shalat berikutnya Ashar pukul 15.29 dengan lima waktu shalat hari ini" loading="lazy" decoding="async">
+          </div>
+          <figcaption>Layar Aminly di iPhone.</figcaption>
+        </figure>
+      </article>
+      <article class="feat flip" id="spliteasy">
+        <div class="feat-text">
+          <div class="feat-head">
+            <img class="ic" src="/assets/icons/spliteasy.webp" srcset="/assets/icons/spliteasy-80.webp 80w, /assets/icons/spliteasy.webp 192w" sizes="56px" width="56" height="56" alt="" loading="lazy" decoding="async">
+            <div><h3>SplitEasy</h3><p class="kind">Split bill</p></div>
+          </div>
+          <p class="say">Foto struknya, tandai siapa makan apa, lalu kirim bagian tiap teman lewat tautan. Gratis, berapa pun orangnya.</p>
+          <p class="where">iPhone dan Android</p>
+          <div class="btns">
+            <a class="btn main" href="https://spliteasy.uncle-z.com/id/" rel="noopener">Buka spliteasy.uncle-z.com</a>
+            <a class="btn line" href="https://apps.apple.com/id/app/spliteasy-bill-splitter/id6764665919" rel="noopener">App Store</a>
+            <a class="btn line" href="https://play.google.com/store/apps/details?id=com.unclez.spliteasy" rel="noopener">Google Play</a>
+          </div>
+        </div>
+        <figure class="shot phone s-spliteasy">
+          <div class="frame">
+            <img src="/assets/screens/spliteasy-id.webp" srcset="/assets/screens/spliteasy-id-400.webp 400w, /assets/screens/spliteasy-id.webp 760w" sizes="(max-width: 430px) calc(100vw - 64px), 320px" width="760" height="777" alt="Layar SplitEasy: daftar menu dari struk dan nama teman yang memakannya" loading="lazy" decoding="async">
+          </div>
+          <figcaption>Layar SplitEasy dengan tagihan contoh.</figcaption>
+        </figure>
+      </article>
+    </div>
+  </section>
+
+  <section class="band grey">
+    <div class="wrap">
+      <h2>Untuk usaha</h2>
+      <article class="feat" id="santura">
+        <div class="feat-text">
+          <div class="feat-head">
+            <img class="ic" src="/assets/icons/santura.webp" srcset="/assets/icons/santura-80.webp 80w, /assets/icons/santura.webp 192w" sizes="56px" width="56" height="56" alt="" loading="lazy" decoding="async">
+            <div><h3>Santura</h3><p class="kind">Kasir restoran</p></div>
+          </div>
+          <p class="say">Aplikasi kasir restoran dengan layar dapur, untuk warung, kafe dan rumah makan. Pesanan yang sama dari beberapa nota dimasak sekali.</p>
+
+          <div class="btns">
+            <a class="btn main" href="https://santura.app/" rel="noopener">Buka santura.app</a>
+          </div>
+        </div>
+        <figure class="shot phone s-santura">
+          <div class="frame">
+            <img src="/assets/screens/santura.webp" srcset="/assets/screens/santura-400.webp 400w, /assets/screens/santura.webp 755w" sizes="(max-width: 430px) calc(100vw - 64px), 320px" width="755" height="863" alt="Layar dapur Santura: empat porsi nasi goreng dari tiga nota dimasak bersama" loading="lazy" decoding="async">
+          </div>
+          <figcaption>Layar dapur Santura dengan pesanan contoh.</figcaption>
+        </figure>
+      </article>
+      <article class="feat flip" id="zaditos">
+        <div class="feat-text">
+          <div class="feat-head">
+            <img class="ic" src="/assets/icons/zaditos.webp" srcset="/assets/icons/zaditos-80.webp 80w, /assets/icons/zaditos.webp 192w" sizes="56px" width="56" height="56" alt="" loading="lazy" decoding="async">
+            <div><h3>ZaditOS</h3><p class="kind">Dari kasir sampai pembukuan</p></div>
+          </div>
+          <p class="say">Kelola penjualan, stok, produksi, dan keuangan usaha Anda dalam satu sistem.</p>
+          <p class="where">Di peramban. Akses lewat pengajuan.</p>
+          <div class="btns">
+            <a class="btn main" href="https://zadit.cloud/" rel="noopener">Buka zadit.cloud</a>
+          </div>
+        </div>
+        <figure class="shot card s-zaditos">
+          <div class="frame">
+            <img src="/assets/screens/zaditos-pos.webp" srcset="/assets/screens/zaditos-pos-400.webp 400w, /assets/screens/zaditos-pos.webp 780w" sizes="(max-width: 430px) calc(100vw - 64px), 416px" width="780" height="466" alt="Layar kasir ZaditOS berisi blus, celana kulot, dan outer rajut" loading="lazy" decoding="async">
+          </div>
+          <figcaption>Contoh penjualan di kasir ZaditOS.</figcaption>
+        </figure>
+      </article>
+      <article class="feat" id="hrdex">
+        <div class="feat-text">
+          <div class="feat-head">
+            <img class="ic" src="/assets/icons/hrdex.webp" srcset="/assets/icons/hrdex-80.webp 80w, /assets/icons/hrdex.webp 192w" sizes="56px" width="56" height="56" alt="" loading="lazy" decoding="async">
+            <div><h3>HRDex</h3><p class="kind">Absen dan cuti</p></div>
+          </div>
+          <p class="say">Absen dan cuti lewat WhatsApp untuk toko yang pakai shift. Pemilik langsung melihat siapa yang sudah datang.</p>
+          <p class="where">Lewat WhatsApp dan Telegram</p>
+          <div class="btns">
+            <a class="btn main" href="https://hrdex.co/id" rel="noopener">Buka hrdex.co</a>
+          </div>
+        </div>
+        <figure class="shot card s-hrdex">
+          <div class="frame">
+            <img src="/assets/screens/hrdex-id.webp" srcset="/assets/screens/hrdex-id-400.webp 400w, /assets/screens/hrdex-id.webp 760w" sizes="(max-width: 430px) calc(100vw - 64px), 416px" width="760" height="594" alt="Kabar pagi HRDex pukul 08.15: 8 dari 10 karyawan sudah masuk di dua gerai" loading="lazy" decoding="async">
+          </div>
+          <figcaption>Contoh kabar pagi dari HRDex.</figcaption>
+        </figure>
+      </article>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap more">
+      <div class="more-head"><h2>Aplikasi lainnya</h2><p>Lihat situs masing-masing aplikasi untuk informasi lengkap.</p></div>
+      <ul class="rows">
+        <li class="row" id="kprku">
+          <img class="ic" src="/assets/icons/kprku.webp" srcset="/assets/icons/kprku-80.webp 80w, /assets/icons/kprku.webp 192w" sizes="56px" width="56" height="56" alt="" loading="lazy" decoding="async">
+          <div class="row-text">
+            <h3>KPRKU <span class="by">by ArahTepat</span></h3>
+            <p>Hitung hemat bersih take over KPR sebelum pindah bank.</p>
+            <p class="where">Web dan iPhone. Simulasi gratis di peramban.</p>
+            <div class="btns">
+              <a class="btn line" href="https://apps.apple.com/id/app/kprku/id6842007427" rel="noopener">App Store</a>
+            </div>
+          </div>
+          <a class="btn line go" href="https://kprku.arahtepat.com/" rel="noopener" aria-label="Buka kprku.arahtepat.com">Buka<span class="host"> kprku.arahtepat.com</span></a>
+        </li>
+        <li class="row" id="pakem">
+          <img class="ic" src="/assets/icons/pakem.webp" srcset="/assets/icons/pakem-80.webp 80w, /assets/icons/pakem.webp 192w" sizes="56px" width="56" height="56" alt="" loading="lazy" decoding="async">
+          <div class="row-text">
+            <h3>Pakem</h3>
+            <p>Ceklis buka dan tutup outlet dengan bukti foto.</p>
+            <p class="where">Untuk kafe dan restoran dengan lebih dari satu outlet</p>
+          </div>
+          <a class="btn line go" href="https://pakem.uncle-z.com/id/" rel="noopener" aria-label="Buka pakem.uncle-z.com">Buka<span class="host"> pakem.uncle-z.com</span></a>
+        </li>
+        <li class="row" id="knurl">
+          <img class="ic" src="/assets/icons/knurl.webp" srcset="/assets/icons/knurl-80.webp 80w, /assets/icons/knurl.webp 192w" sizes="56px" width="56" height="56" alt="" loading="lazy" decoding="async">
+          <div class="row-text">
+            <h3>Knurl</h3>
+            <p>Work order dengan bukti foto untuk tim perawatan gedung.</p>
+            <p class="where">Uji coba 14 hari</p>
+          </div>
+          <a class="btn line go" href="https://knurl.work/id/" rel="noopener" aria-label="Buka knurl.work">Buka<span class="host"> knurl.work</span></a>
+        </li>
+        <li class="row" id="skoru">
+          <img class="ic" src="/assets/icons/skoru.webp" srcset="/assets/icons/skoru-80.webp 80w, /assets/icons/skoru.webp 192w" sizes="56px" width="56" height="56" alt="" loading="lazy" decoding="async">
+          <div class="row-text">
+            <h3>Skoru</h3>
+            <p>Catat skor 13 olahraga dan bagikan tautannya ke teman.</p>
+            <p class="where">Aplikasi web dan Android</p>
+          </div>
+          <a class="btn line go" href="https://skoru.club/id/" rel="noopener" aria-label="Buka skoru.club">Buka<span class="host"> skoru.club</span></a>
+        </li>
+        <li class="row" id="toolzpad">
+          <img class="ic" src="/assets/icons/toolzpad.webp" srcset="/assets/icons/toolzpad-80.webp 80w, /assets/icons/toolzpad.webp 192w" sizes="56px" width="56" height="56" alt="" loading="lazy" decoding="async">
+          <div class="row-text">
+            <h3>ToolzPad</h3>
+            <p>Kode QR, konversi file, kata sandi, dan invoice sekaligus.</p>
+            <p class="where">iPhone dan Mac</p>
+            <div class="btns">
+              <a class="btn line" href="https://apps.apple.com/id/app/toolzpad/id6761078050" rel="noopener">App Store</a>
+              <a class="btn line" href="https://apps.apple.com/id/app/toolzpad-desktop/id6761079394" rel="noopener">Mac App Store</a>
+            </div>
+          </div>
+          <a class="btn line go" href="https://toolzpad.uncle-z.com/id/" rel="noopener" aria-label="Buka toolzpad.uncle-z.com">Buka<span class="host"> toolzpad.uncle-z.com</span></a>
+        </li>
+        <li class="row" id="kota">
+          <img class="ic" src="/assets/icons/kota.webp" srcset="/assets/icons/kota-80.webp 80w, /assets/icons/kota.webp 192w" sizes="56px" width="56" height="56" alt="" loading="lazy" decoding="async">
+          <div class="row-text">
+            <h3>Kota</h3>
+            <p>Permainan papan tentang 24 kota Indonesia, 2 sampai 6 pemain.</p>
+            <p class="where">Sedang uji tertutup di Android dan iPhone</p>
+          </div>
+          <a class="btn line go" href="https://playkota.com/" rel="noopener" aria-label="Buka playkota.com">Buka<span class="host"> playkota.com</span></a>
+        </li>
+        <li class="row" id="quay">
+          <img class="ic" src="/assets/icons/quay.webp" srcset="/assets/icons/quay-80.webp 80w, /assets/icons/quay.webp 192w" sizes="56px" width="56" height="56" alt="" loading="lazy" decoding="async">
+          <div class="row-text">
+            <h3>Quay</h3>
+            <p>Database client untuk lebih dari 20 engine.</p>
+            <p class="where">macOS, Windows, dan Linux</p>
+          </div>
+          <a class="btn line go" href="https://quay.uncle-z.com/id/" rel="noopener" aria-label="Buka quay.uncle-z.com">Buka<span class="host"> quay.uncle-z.com</span></a>
+        </li>
+        <li class="row" id="runa">
+          <img class="ic" src="/assets/icons/runa.webp" srcset="/assets/icons/runa-80.webp 80w, /assets/icons/runa.webp 192w" sizes="56px" width="56" height="56" alt="" loading="lazy" decoding="async">
+          <div class="row-text">
+            <h3>Runa</h3>
+            <p>Asisten suara dan teks untuk pelanggan bisnis Anda.</p>
+            <p class="where">Baru dimulai</p>
+          </div>
+          <a class="btn line go" href="https://runa.uncle-z.com/" rel="noopener" aria-label="Buka runa.uncle-z.com">Buka<span class="host"> runa.uncle-z.com</span></a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band grey" id="tentang">
+    <div class="wrap about">
+      <div>
+        <h2>Siapa di balik aplikasi ini</h2>
+        <p>Uncle Z (Uncle Z Holdings) adalah studio produk independen di Jakarta, Indonesia, berdiri sejak 2024.</p>
+        <p>Uncle Z dipimpin oleh Zaid Yasyaf, Tech Lead dengan pengalaman lebih dari 10 tahun membangun perangkat lunak di fintech, e-commerce, dan SaaS, antara lain di Tokopedia dan Mekari.</p>
+        <div class="btns">
+          <a class="btn line" href="https://linkedin.com/in/zaidysf" rel="noopener">LinkedIn</a>
+          <a class="btn line" href="https://github.com/zaidysf" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <dl class="facts">
+        <div><dt>Nama</dt><dd>Uncle Z (Uncle Z Holdings)</dd></div>
+        <div><dt>Lokasi</dt><dd>Jakarta, Indonesia</dd></div>
+        <div><dt>Berdiri</dt><dd>2024</dd></div>
+        <div><dt>Pendiri</dt><dd>Zaid Yasyaf</dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:hello@uncle-z.com">hello@uncle-z.com</a></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band" id="kontak">
+    <div class="wrap trio">
+      <div>
+        <h2>Hubungi kami</h2>
+        <p>Untuk pertanyaan tentang aplikasi, pembayaran, atau kerja sama, kirim email ke hello@uncle-z.com. Kami membalas permintaan pengembalian dana dalam 3 hari kerja.</p>
+        <div class="btns">
+          <a class="btn main" href="mailto:hello@uncle-z.com">Kirim email</a>
+        </div>
+      </div>
+      <div>
+        <h2>Syarat, privasi, dan pengembalian dana</h2>
+        <p>Untuk uncle-z.com dan layanan kami, dalam bahasa Inggris.</p>
+        <div class="btns">
+          <a class="btn line" href="/terms">Syarat layanan</a>
+          <a class="btn line" href="/privacy">Kebijakan privasi</a>
+          <a class="btn line" href="/refund">Pengembalian dana</a>
+        </div>
+      </div>
+      <div>
+        <h2>Butuh dibuatkan perangkat lunak?</h2>
+        <p>Kami juga mengerjakan layanan pengembangan dengan lingkup dan harga tetap.</p>
+        <div class="btns">
+          <a class="btn line" href="https://book.uncle-z.com" rel="noopener">Lihat layanan kami</a>
+          <a class="btn line" href="https://cal.com/uncle-z/quick-chat" rel="noopener">Ngobrol 15 menit, gratis</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="/id/"><img src="/assets/uncle-z-mark-white.svg" width="28" height="27" alt=""><span>Uncle Z</span></a>
+      <p>Dibuat di Jakarta.<br><a href="mailto:hello@uncle-z.com">hello@uncle-z.com</a></p>
+    </div>
+    <div><h2>Aplikasi</h2><ul class="cols2">
+          <li><a href="https://aminly.app/id/" rel="noopener">Aminly</a></li>
+          <li><a href="https://santura.app/" rel="noopener">Santura</a></li>
+          <li><a href="https://spliteasy.uncle-z.com/id/" rel="noopener">SplitEasy</a></li>
+          <li><a href="https://zadit.cloud/" rel="noopener">ZaditOS</a></li>
+          <li><a href="https://hrdex.co/id" rel="noopener">HRDex</a></li>
+          <li><a href="https://kprku.arahtepat.com/" rel="noopener">KPRKU</a></li>
+          <li><a href="https://pakem.uncle-z.com/id/" rel="noopener">Pakem</a></li>
+          <li><a href="https://knurl.work/id/" rel="noopener">Knurl</a></li>
+          <li><a href="https://skoru.club/id/" rel="noopener">Skoru</a></li>
+          <li><a href="https://toolzpad.uncle-z.com/id/" rel="noopener">ToolzPad</a></li>
+          <li><a href="https://playkota.com/" rel="noopener">Kota</a></li>
+          <li><a href="https://quay.uncle-z.com/id/" rel="noopener">Quay</a></li>
+          <li><a href="https://runa.uncle-z.com/" rel="noopener">Runa</a></li>
+        </ul></div>
+    <div><h2>Ketentuan</h2><ul>
+          <li><a href="/terms">Syarat layanan</a></li>
+          <li><a href="/privacy">Kebijakan privasi</a></li>
+          <li><a href="/refund">Pengembalian dana</a></li>
+        </ul></div>
+    <div><h2>Lainnya</h2><ul>
+      <li><a href="https://book.uncle-z.com" rel="noopener">book.uncle-z.com</a></li>
+      <li><a href="https://github.com/zaidysf/zclawd" rel="noopener">ZClawd di GitHub</a></li>
+      <li><a href="/play">Mode permainan</a></li>
+      <li><a href="/" hreflang="en">English</a></li>
+    </ul></div>
+  </div>
+  <div class="wrap foot-end"><p>&copy; 2026 Uncle Z. Jakarta, Indonesia.</p></div>
+</footer>
+</body>
+</html>

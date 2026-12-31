@@ -14,10 +14,20 @@
 <meta property="og:title" content="GRAND THEFT ARCADE — an original top-down city sandbox">
 <meta property="og:description" content="Grand Theft Arcade — an original top-down city sandbox you can play in the browser, part of the uncle-z studio site.">
 <meta property="og:url" content="https://uncle-z.com/arcade">
-<meta property="og:image" content="https://uncle-z.com/assets/og-image.png">
+<meta property="og:image" content="https://uncle-z.com/assets/og-home-en.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/games.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "GRAND THEFT ARCADE — an original top-down city sandbox",
+  "url": "https://uncle-z.com/arcade",
+  "inLanguage": "en"
+}
+</script>
 <style>
   :root{
     --bg:#06101c;
@@ -36,7 +46,6 @@
   }
   html,body{margin:0;padding:0;height:100%;background:var(--bg);color:var(--ink);
     font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;overflow:hidden;user-select:none;}
-  @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Bungee:wght@400&display=swap');
 
   /* === Portrait rotate prompt (forced when in portrait orientation) === */
   .rotate-prompt {
@@ -257,7 +266,7 @@
   #wasted{position:fixed;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.78);
     z-index:9;opacity:0;pointer-events:none;transition:opacity .8s;}
   #wasted.show{opacity:1;pointer-events:auto;}
-  #wasted h1{font-family:"Arial Black",sans-serif;font-size:120px;color:var(--accent);
+  #wasted h2{font-family:"Arial Black",sans-serif;font-size:120px;color:var(--accent);
     letter-spacing:-2px;font-style:italic;
     text-shadow:0 0 50px rgba(255,58,42,.6);margin:0;}
   #wasted p{color:var(--dim);font-family:"JetBrains Mono",monospace;letter-spacing:4px;
@@ -394,7 +403,7 @@
   <div class="toast" id="toast"></div>
 </div>
 
-<div id="wasted"><div><h1>BUSTED</h1><p>press R to respawn</p></div></div>
+<div id="wasted"><div><h2>BUSTED</h2><p>press R to respawn</p></div></div>
 
 <!-- splash screen shown at start -->
 <div id="splash" class="modal">
@@ -509,7 +518,7 @@
     display: inline-flex; align-items: center; min-height: 44px; margin-top: 16px;
     color: var(--ink); font: 13px 'JetBrains Mono', monospace;
   }
-  #wasted h1 { font-size: min(15vw,120px); }
+  #wasted h2 { font-size: min(15vw,120px); }
   .minimap { width: min(26vh,210px); height: min(26vh,210px); }
   .controls { max-width: 48vw; }
   #aim-zone { top: max(66px,12vh); bottom: 0; height: auto; }
