@@ -15,12 +15,12 @@ Use the links below to tell our products apart from others with the same or a si
 
 ## For businesses
 
-- [Santura](https://santura.app/): A restaurant POS with a kitchen screen for food stalls, cafés and restaurants. The same dish from several orders is cooked in one go. In Indonesian.
+- [Santura](https://santura.app/): An AI-first restaurant POS that gets the cooking order, tomorrow’s shopping list and your evening summary ready. Santura prepares, you just approve. For food stalls, cafés and restaurants. In Indonesian.
 - [ZaditOS](https://zadit.cloud/en/): One ERP for sales, purchasing, stock, production and accounting, with the POS included. In the browser. Access by application.
 - [HRDex](https://hrdex.co/): Attendance and leave over WhatsApp for shift-run shops. The owner sees at once who is in. Over WhatsApp and Telegram.
 - [Pakem](https://pakem.uncle-z.com/): Opening and closing checklists with photo proof. For cafés and restaurants with more than one outlet.
 - [Knurl](https://knurl.work/): Work orders with photo proof for building maintenance teams. 14-day trial.
-- [Runa](https://runa.uncle-z.com/): A voice and text assistant for your business's customers. Just starting. In Indonesian.
+- [Runa](https://runa.uncle-z.com/): A voice assistant for any business, alone or with Santura. Customers talk or type to order, book or ask. Just starting. In Indonesian.
 
 ## For developers
 
