@@ -6,9 +6,9 @@ The company site is plain HTML and CSS. Publish the files as they are. There is 
 
 English lives in `index.html` at `/`. Indonesian lives in `id/index.html` at `/id/`. Both pages link to each other. Keep their app shelves, product descriptions, platform notes, store links and JSON-LD lists in sync with `llms.txt`. The two home share pictures are in `assets/og-home-*.png`.
 
-The host serves extensionless addresses for `privacy.html`, `refund.html`, `terms.html`, `toolzpad.html`, `play.html` and `arcade.html`. Keep the files and the existing redirects. The sitemap lists canonical pages only. The résumé is available at `/Zaid-Yasyaf-Resume.pdf`.
+The host serves extensionless addresses for `privacy.html`, `refund.html` and `terms.html`. Keep the files and the existing redirects. `/toolzpad` forwards to toolzpad.uncle-z.com; `/play` and `/arcade` (the old game mode, removed on 2 January 2027) answer 410. The sitemap lists canonical pages only. The résumé is available at `/Zaid-Yasyaf-Resume.pdf`.
 
-Company, policy and ToolzPad pages share `style.css`. The game pages keep their interactive layouts and share font declarations in `games.css`. Fonts and their licenses are in `fonts/`. The product screens show examples. The ZaditOS checkout is the mobile POS example from the 31 December 2026 product review.
+Company and policy pages share `style.css`. Fonts and their licenses are in `fonts/`. The product screens show examples. The ZaditOS checkout is the mobile POS example from the 31 December 2026 product review.
 
 ## Checks
 

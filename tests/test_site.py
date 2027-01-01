@@ -151,13 +151,11 @@ class SiteTests(unittest.TestCase):
 class ProductTests(unittest.TestCase):
     def test_aminly_copy(self):
         home = PAGES["/"]
-        play = PAGES["/play"].source
         products = next(node for node in home.graph if node["@type"] == "ItemList")
         aminly = next(item for item in products["itemListElement"] if item["name"] == "Aminly")
         self.assertIn("Prayer times and adhan", aminly["description"])
         self.assertIn(aminly["description"], " ".join(home.words))
-        self.assertRegex(play, r"name: 'Aminly'.*prayer times and adhan")
-        self.assertNotRegex(home.source + PAGES["/id/"].source + play,
+        self.assertNotRegex(home.source + PAGES["/id/"].source,
                             r"(?i)accurate prayer times|(?:waktu|jadwal) s[ha]+lat (?:yang )?akurat")
 
     def test_shelf_and_structured_data(self):
