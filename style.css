@@ -311,6 +311,16 @@ ul {
   color: var(--soft);
   font-size: 1rem;
 }
+.tag {
+  margin-top: 1rem;
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+.tag + .say {
+  margin-top: 0.5rem;
+}
 .say {
   margin-top: 0.9rem;
   font-size: 1.125rem;
@@ -665,6 +675,9 @@ ul {
   }
   .feat h3 {
     font-size: 2rem;
+  }
+  .tag {
+    font-size: 1.75rem;
   }
   .say {
     font-size: 1.3rem;
