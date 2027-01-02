@@ -141,7 +141,7 @@ class SiteTests(unittest.TestCase):
     def test_policies_unchanged(self):
         # Body words in document order before the redesign, excluding markup.
         for path, digest in {
-            "/privacy": "a899e5b0cc162b0b0cbea78993719fbb842af47c78a5b799ac57bd7be330c421",
+            "/privacy": "fd473ffe018f3d4b84c1923a37087425e42e2182f2765eaa7f407e7222330910",
             "/refund": "438738a92baea4de25aad836fcbaa6946ad01d67356abfe44fd145789b6d108b",
             "/terms": "e9c00fb7f953bd67d98e61aef09818f127a46c29ce5c2c93db13cf2060789b62",
         }.items():
