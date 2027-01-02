@@ -69,7 +69,7 @@
 
     <h2>Payments</h2>
     <p>
-      Payments flow through licensed payment service providers (PSPs) — currently <strong>DOKU</strong> and <strong>NICEPAY</strong> for Indonesian rails (QRIS, Virtual Account), and <strong>Paddle</strong> / <strong>PayPal</strong> for international cards. The PSPs handle card data directly. We never see, store, or transmit your full card number.
+      Payments flow through licensed payment service providers (PSPs) — in our products currently <strong>iPaymu</strong> and <strong>Duitku</strong> for payments in rupiah and <strong>Polar</strong> for payments in dollars. Inside store apps, Apple and Google take the payment. Services booked at book.uncle-z.com are paid through <strong>PayPal</strong>, <strong>DANA</strong> or a bank transfer to <strong>BCA</strong>. They handle card data directly. We never see, store, or transmit your full card number.
     </p>
     <p>
       We do receive and store: payment amount, currency, payment method (e.g. "QRIS"), the buyer's email, the PSP's transaction reference, and any metadata our products attach (e.g. an order number). This is the minimum needed to issue receipts, support refunds, and reconcile our books.
@@ -77,7 +77,7 @@
 
     <h2>Where data is stored</h2>
     <p>
-      Operational data lives in databases we run on servers in Singapore (closest cloud region for Indonesian latency). Backups are encrypted and stored in the same region. Some data flows transit international PSP networks (Paddle, PayPal) — this is documented in the relevant PSP's own privacy policy.
+      Operational data lives in databases we run on servers in Singapore (closest cloud region for Indonesian latency). Backups are encrypted and stored in the same region. Some data flows transit international PSP networks (Polar, PayPal) — this is documented in the relevant PSP's own privacy policy.
     </p>
 
     <h2>Sharing</h2>
@@ -87,6 +87,7 @@
       <li>Indonesian tax authorities (DJP) to the extent required by law.</li>
       <li>Email/messaging providers strictly to send you the message you asked for (e.g. a receipt, a project update).</li>
       <li>Anthropic (Claude), when we use it to help us read, translate or answer an email you sent to one of our addresses. It keeps the text for up to 30 days and does not train models on it. A person checks every reply before it is sent.</li>
+      <li>Cloudflare, when we send you a file that is too big for an email. The file is kept in private storage, opens only through the link in our email, and is deleted after at most 31 days.</li>
     </ul>
 
     <h2>Your rights under UU PDP</h2>
