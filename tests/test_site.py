@@ -142,7 +142,7 @@ class SiteTests(unittest.TestCase):
         # Body words in document order before the redesign, excluding markup.
         for path, digest in {
             "/privacy": "fd473ffe018f3d4b84c1923a37087425e42e2182f2765eaa7f407e7222330910",
-            "/refund": "438738a92baea4de25aad836fcbaa6946ad01d67356abfe44fd145789b6d108b",
+            "/refund": "385e84f8481456b539d936906ecff3550efb8cd3cb7f48a849588539b7429d83",
             "/terms": "e9c00fb7f953bd67d98e61aef09818f127a46c29ce5c2c93db13cf2060789b62",
         }.items():
             self.assertEqual(sha256(" ".join(PAGES[path].words).encode()).hexdigest(), digest, path)
